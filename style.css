@@ -1,0 +1,30 @@
+@font-face{font-family:"Kantumruy Pro";font-weight:400;font-display:swap;src:url(fonts/kantumruy-pro-khmer-400-normal.woff2) format("woff2");unicode-range:U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC}
+@font-face{font-family:"Kantumruy Pro";font-weight:400;font-display:swap;src:url(fonts/kantumruy-pro-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F}
+@font-face{font-family:"Kantumruy Pro";font-weight:700;font-display:swap;src:url(fonts/kantumruy-pro-khmer-700-normal.woff2) format("woff2");unicode-range:U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC}
+@font-face{font-family:"Kantumruy Pro";font-weight:700;font-display:swap;src:url(fonts/kantumruy-pro-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F}
+@font-face{font-family:Koulen;font-display:swap;src:url(fonts/koulen-khmer-400-normal.woff2) format("woff2");unicode-range:U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#2a1230;font:17px/1.75 "Kantumruy Pro","Noto Sans Khmer",system-ui,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+header img{height:44px;width:auto;display:block}
+a{color:#2a1230;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #2a1230;outline-offset:3px}
+.hero{background:#f8791d}
+.hero .w{padding-top:56px;padding-bottom:56px}
+.hero h1{font:400 clamp(32px,6.5vw,56px)/1.5 Koulen,"Kantumruy Pro","Noto Sans Khmer",sans-serif;margin:0 0 12px;max-width:16em}
+.hero p{margin:0;max-width:34em;font-size:19px}
+.tag{margin-top:20px!important;font-weight:700}
+h2{font-size:25px;line-height:1.5;margin:0 0 14px}
+section .w{padding-top:44px;padding-bottom:8px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 36px;margin:0;padding:0;list-style:none}
+.f li{border-top:2px solid #2a1230;padding:12px 0 18px}
+.f b{display:block}
+footer{margin-top:48px;background:#f3edf5}
+footer .w{padding-top:24px;padding-bottom:28px}
+footer p{margin:0 0 6px}
+footer a{margin-right:18px;display:inline-block;padding:4px 0}
+.doc{max-width:720px}
+.doc h1{font-size:32px;line-height:1.35;margin:28px 0 6px}
+.doc h2{margin:32px 0 8px;font-size:22px}
+.doc li{margin-bottom:6px}
